@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.00A"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -661,13 +661,8 @@
     "top_level_sheets": [
       {
         "filename": "ZAP-010A.kicad_sch",
-        "name": "ZAP-010A-Power",
-        "uuid": "4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
-      },
-      {
-        "filename": "untitled.kicad_sch",
-        "name": "ZAP-010A-uController",
-        "uuid": "82e7e4db-0d50-42b7-ac0f-343221f41987"
+        "name": "",
+        "uuid": "94dee854-0a53-4e1f-93e1-224f71ccb1f3"
       }
     ],
     "used_designators": "#PWR1-5,C1-6,D1-2,F1,J1,R1-2,RV1,U1-2",
@@ -675,12 +670,8 @@
   },
   "sheets": [
     [
-      "4bdd5c0c-c6b4-4919-a2a9-8a905337cf27",
-      "ZAP-010A-Power"
-    ],
-    [
-      "82e7e4db-0d50-42b7-ac0f-343221f41987",
-      "ZAP-010A-uController"
+      "94dee854-0a53-4e1f-93e1-224f71ccb1f3",
+      ""
     ]
   ],
   "text_variables": {},

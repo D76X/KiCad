@@ -1,0 +1,20 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "94dee854-0a53-4e1f-93e1-224f71ccb1f3")
+	(paper "A4")
+	(title_block
+		(title "Zeen-AI-Plug Inputs and Outputs")
+		(date "2026-12-02")
+		(rev "1.00A")
+		(company "New Thinking Technologies")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+	(embedded_fonts no)
+)
