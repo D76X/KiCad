@@ -11,6 +11,146 @@
 		(company "New Thinking Technologies")
 	)
 	(lib_symbols
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diode:1N4148W"
 			(pin_numbers
 				(hide yes)
@@ -877,7 +1017,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06915954-a564-4568-af60-6fe275200b1f")
-		(property "Reference" "D2"
+		(property "Reference" "D21"
 			(at 91.44 58.4199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -961,9 +1101,9 @@
 			(uuid "7fc7fdcd-f68f-4702-bb06-63cf39be561c")
 		)
 		(instances
-			(project "ZAP-010A-inputs-outputs"
+			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "D2")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -972,6 +1112,7 @@
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
 		(at 91.44 72.39 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -979,10 +1120,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3d69c171-559e-4177-88ae-2dea20c71f04")
-		(property "Reference" "Q1"
-			(at 97.79 71.1199 0)
+		(property "Reference" "Q21"
+			(at 85.09 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -993,7 +1133,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 97.79 73.6599 0)
+			(at 85.09 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1004,7 +1144,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 96.52 74.295 0)
+			(at 86.36 74.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1017,7 +1157,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 96.52 76.2 0)
+			(at 86.36 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1049,9 +1189,9 @@
 			(uuid "608d7eed-a125-47ed-afd6-5552752b289b")
 		)
 		(instances
-			(project "ZAP-010A-inputs-outputs"
+			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "Q1")
+					(reference "Q21")
 					(unit 1)
 				)
 			)
@@ -1069,7 +1209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83ed7543-554b-441b-9b32-3075a1c4c93c")
-		(property "Reference" "K1"
+		(property "Reference" "K21"
 			(at 62.23 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1141,9 +1281,255 @@
 			(uuid "ee33dccd-500e-4995-99d7-2f3df863b29a")
 		)
 		(instances
-			(project "ZAP-010A-inputs-outputs"
+			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "K1")
+					(reference "K21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 105.41 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "866b84ee-dba4-4760-8c6f-495439e265de")
+		(property "Reference" "R22"
+			(at 107.95 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 107.95 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 103.632 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 105.41 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "96bdacb1-ac36-4adf-ad85-cba7bf4ae915")
+		)
+		(pin "1"
+			(uuid "d8f34c57-960f-4f7e-9d59-a4b784681298")
+		)
+		(instances
+			(project "ZAP-010A-inputs-outputs-sheet-02"
+				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 107.95 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b11398d-e289-43d2-9cc9-4af712a74061")
+		(property "Reference" "R23"
+			(at 110.49 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 110.49 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.172 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 107.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f5592613-8a1b-49eb-9f61-d222ff4ef349")
+		)
+		(pin "1"
+			(uuid "46adf082-8d36-4e8e-9a91-c04940699083")
+		)
+		(instances
+			(project "ZAP-010A-inputs-outputs-sheet-02"
+				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dea4104f-eaae-492c-9fac-d379e4905058")
+		(property "Reference" "R21"
+			(at 106.68 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 106.68 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.362 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 104.14 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8ef68908-eef1-4001-8fdf-e3618cf4d974")
+		)
+		(pin "1"
+			(uuid "fe9084cb-f269-49a4-ba20-942c64424fa8")
+		)
+		(instances
+			(project "ZAP-010A-inputs-outputs-sheet-02"
+				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
+					(reference "R21")
 					(unit 1)
 				)
 			)
