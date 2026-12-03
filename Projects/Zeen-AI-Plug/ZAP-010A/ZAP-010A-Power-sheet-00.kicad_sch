@@ -2776,6 +2776,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 60.96) (xy 40.64 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "729caaa0-0364-459f-9abb-c14cac8e4a5b")
+	)
+	(wire
+		(pts
 			(xy 175.26 133.35) (xy 175.26 137.16)
 		)
 		(stroke
@@ -2926,7 +2936,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 76.2) (xy 54.61 76.2)
+			(xy 36.83 68.58) (xy 40.64 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2953,6 +2963,16 @@
 			(type default)
 		)
 		(uuid "a7a0599e-c748-4ed8-b0ab-b0870d34788f")
+	)
+	(wire
+		(pts
+			(xy 36.83 63.5) (xy 40.64 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b28539d1-670c-4802-a44a-671a17f56bab")
 	)
 	(wire
 		(pts
@@ -3046,7 +3066,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 73.66) (xy 54.61 73.66)
+			(xy 36.83 66.04) (xy 40.64 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3140,7 +3160,7 @@
 	)
 	(global_label "NEUTRAL"
 		(shape input)
-		(at 54.61 73.66 0)
+		(at 40.64 66.04 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3150,7 +3170,7 @@
 		)
 		(uuid "71c96079-46ce-4568-ab97-59e5bded939d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.7595 73.66 0)
+			(at 51.7895 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3164,7 +3184,7 @@
 	)
 	(global_label "LINE"
 		(shape input)
-		(at 54.61 76.2 0)
+		(at 40.64 68.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3174,7 +3194,55 @@
 		)
 		(uuid "8eace3d2-3505-4ceb-9b96-439dad5d8a1d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.7076 76.2 0)
+			(at 47.7376 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RELAY-NORMALLY-OPEN"
+		(shape input)
+		(at 40.64 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "902f95f7-0345-4f53-9e34-2f6b8a6f8c5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.0901 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RELAY-COMMON"
+		(shape input)
+		(at 40.64 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a1c2e85c-ebbc-4b74-8af9-9e2db4a332df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.9862 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3285,7 +3353,7 @@
 			(uuid "d59a4237-4c1e-472b-9220-1d5326270355")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "U2")
 					(unit 1)
@@ -3367,7 +3435,7 @@
 			(uuid "bc789215-9fbe-4522-b82f-263a95ac715f")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "C5")
 					(unit 1)
@@ -3445,7 +3513,7 @@
 			(uuid "e6e37c2b-1f61-4654-a5aa-6c77947ea310")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "#PWR01")
 					(unit 1)
@@ -3455,7 +3523,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x04")
-		(at 45.72 73.66 180)
+		(at 31.75 66.04 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3466,7 +3534,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c5e6636-7074-4685-ac70-66354b818d8c")
 		(property "Reference" "J1"
-			(at 45.72 62.23 0)
+			(at 31.75 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3476,7 +3544,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x04"
-			(at 45.72 64.77 0)
+			(at 31.75 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3486,7 +3554,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 73.66 0)
+			(at 31.75 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3497,7 +3565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 73.66 0)
+			(at 31.75 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3508,7 +3576,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 45.72 73.66 0)
+			(at 31.75 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3531,7 +3599,7 @@
 			(uuid "d5243c4b-3f6c-4220-9338-676560058ff1")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "J1")
 					(unit 1)
@@ -3611,7 +3679,7 @@
 			(uuid "9c5c59ae-ef8b-4825-8a24-9c33be1528c5")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "D2")
 					(unit 1)
@@ -3693,7 +3761,7 @@
 			(uuid "f5153a79-4114-423b-a369-a50cdd45a649")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "R1")
 					(unit 1)
@@ -3771,7 +3839,7 @@
 			(uuid "5a2741be-0acb-44c5-99f8-f538ac2a47a3")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "#PWR03")
 					(unit 1)
@@ -3849,7 +3917,7 @@
 			(uuid "afc3a64f-086b-43c8-812b-e9ae2f18b483")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "#PWR05")
 					(unit 1)
@@ -3942,7 +4010,7 @@
 			(uuid "000f49cd-8605-4f60-8625-bba0cdb1a487")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "D1")
 					(unit 1)
@@ -4024,7 +4092,7 @@
 			(uuid "924c0204-d395-4810-acca-2f8a6bfef6d3")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "C2")
 					(unit 1)
@@ -4104,7 +4172,7 @@
 			(uuid "ea472273-2cbc-433c-b6b1-e66b49e50907")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "F1")
 					(unit 1)
@@ -4182,7 +4250,7 @@
 			(uuid "e2070269-5a23-4838-8e7c-14614a8cbcfa")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "#PWR02")
 					(unit 1)
@@ -4264,7 +4332,7 @@
 			(uuid "103ac706-471f-4e9d-b2b5-b71e4c53fed2")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "R2")
 					(unit 1)
@@ -4400,7 +4468,7 @@
 			(uuid "f77c195c-6c04-4e2d-ac09-4683e922a9b9")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "RV1")
 					(unit 1)
@@ -4482,7 +4550,7 @@
 			(uuid "6eb3f294-d1e3-40f5-819c-827fc1e440c5")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "C3")
 					(unit 1)
@@ -4564,7 +4632,7 @@
 			(uuid "709dee86-de63-4412-af31-60a4d01a24db")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "C6")
 					(unit 1)
@@ -4646,7 +4714,7 @@
 			(uuid "0425010e-0b90-468a-a28f-d14342a06fca")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "C4")
 					(unit 1)
@@ -4732,7 +4800,7 @@
 			(uuid "cef99bb4-fea4-471f-8963-310498874982")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "U1")
 					(unit 1)
@@ -4814,7 +4882,7 @@
 			(uuid "88c014f2-a41d-420f-9251-b232791af86d")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "C1")
 					(unit 1)
@@ -4892,7 +4960,7 @@
 			(uuid "5660c70d-180d-453c-affd-8811b2ce84e4")
 		)
 		(instances
-			(project "ZAP-010A-Power"
+			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
 					(reference "#PWR04")
 					(unit 1)
