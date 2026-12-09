@@ -2122,6 +2122,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 148.59) (xy 111.76 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03b43656-0953-46e9-a521-f57cb5dcafbe")
+	)
+	(wire
+		(pts
 			(xy 104.14 48.26) (xy 88.9 48.26)
 		)
 		(stroke
@@ -2322,6 +2332,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 132.08) (xy 109.22 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b5bae9f-1be5-4f03-b10d-d61fe6da1469")
+	)
+	(wire
+		(pts
 			(xy 241.3 76.2) (xy 236.22 76.2)
 		)
 		(stroke
@@ -2472,6 +2492,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 148.59) (xy 109.22 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b78f692-01b2-4b22-8147-f0e36ce8ca8e")
+	)
+	(wire
+		(pts
 			(xy 88.9 72.39) (xy 88.9 77.47)
 		)
 		(stroke
@@ -2509,6 +2539,16 @@
 			(type default)
 		)
 		(uuid "95624908-9c35-4489-b39f-32dbb93f264a")
+	)
+	(wire
+		(pts
+			(xy 111.76 134.62) (xy 111.76 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9762df8b-4066-4e1b-b3b9-8232f4786852")
 	)
 	(wire
 		(pts
@@ -2814,6 +2854,30 @@
 			)
 		)
 	)
+	(global_label "SCL2"
+		(shape input)
+		(at 111.76 153.67 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "100f22f8-50ba-4bf2-8d1e-68cfd79de138")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.76 161.3723 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "RELAY-NORMALLY-OPEN"
 		(shape input)
 		(at 62.23 35.56 180)
@@ -2827,6 +2891,30 @@
 		(uuid "27585b72-5b6f-4015-a62f-f36e0cabe08f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 35.7799 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA2"
+		(shape input)
+		(at 109.22 153.67 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "68e68ee7-0a2c-41aa-8375-d4f29ead83cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 161.4328 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4373,6 +4461,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 109.22 144.78 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "62a77f61-882d-413a-b4c9-e5970a21d735")
+		(property "Reference" "R206"
+			(at 106.68 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 109.22 145.034 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.998 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 109.22 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a706063a-725b-4abc-8ec5-5227d903d203")
+		)
+		(pin "2"
+			(uuid "56eb5191-df6c-416e-9175-353f0451e95d")
+		)
+		(instances
+			(project "ZAP-010A-inputs-outputs-sheet-02"
+				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
+					(reference "R206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Relay:Relay_SPDT")
 		(at 73.66 59.69 0)
 		(mirror y)
@@ -5443,6 +5611,85 @@
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
 					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 111.76 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc958a86-6706-4426-b0c6-74ad0dc7a08f")
+		(property "Reference" "R205"
+			(at 114.3 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 111.76 145.034 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.982 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0fcfbdd-a3fe-47ee-9f95-d8c1d990c4b7")
+		)
+		(pin "2"
+			(uuid "69641989-e670-4699-b485-3e358be19c16")
+		)
+		(instances
+			(project "ZAP-010A-inputs-outputs-sheet-02"
+				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
+					(reference "R205")
 					(unit 1)
 				)
 			)
