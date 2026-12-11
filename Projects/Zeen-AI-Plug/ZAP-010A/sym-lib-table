@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "ZEEN-AI-FOOTPRINTS") (type "KiCad") (uri "ZEEN_AI_PLUG_FOOTPRINTS_DIR") (options "") (descr ""))
+	(lib (name "ZEEN_AI_PLUG_FOOTPRINTS_DIR") (type "KiCad") (uri "${KIPRJMOD}/External-libraries/symbols") (options "") (descr ""))
 )
