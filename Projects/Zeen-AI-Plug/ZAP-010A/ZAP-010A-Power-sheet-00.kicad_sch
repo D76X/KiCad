@@ -2417,12 +2417,6 @@
 		(uuid "19462326-3203-4cae-a22e-25d4665f9282")
 	)
 	(junction
-		(at 110.49 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "336034f7-9a49-4163-a50c-d9a89333bfc1")
-	)
-	(junction
 		(at 143.51 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2533,16 +2527,6 @@
 			(type default)
 		)
 		(uuid "0c8cb12c-7d8e-42da-b4ff-24ce7444286c")
-	)
-	(wire
-		(pts
-			(xy 95.25 137.16) (xy 110.49 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14499814-2768-4fa4-bf82-8674392e5c47")
 	)
 	(wire
 		(pts
@@ -2813,6 +2797,16 @@
 			(type default)
 		)
 		(uuid "7b9fa9ec-ca71-4625-9fc5-c3ab44b38873")
+	)
+	(wire
+		(pts
+			(xy 86.36 123.19) (xy 95.25 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c85ae31-b55e-4cf8-a716-aeeecedea885")
 	)
 	(wire
 		(pts
@@ -3133,6 +3127,30 @@
 			(type default)
 		)
 		(uuid "fab48731-49c2-4fca-83f8-6ce1059703b5")
+	)
+	(global_label "VBUS"
+		(shape input)
+		(at 86.36 123.19 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "186ad0d7-46df-48df-8491-79142f297ac9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.4762 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "LINE"
 		(shape input)
