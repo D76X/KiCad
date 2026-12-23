@@ -1276,6 +1276,17 @@
 		)
 		(uuid "b714d270-1bc0-4d33-9346-77b041628f9c")
 	)
+	(text "Provide real time to enable:\n\n- scheduling\n- countdown timers\n- time-based automations"
+		(exclude_from_sim no)
+		(at 230.886 57.912 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d7568427-909c-43e6-9e28-5833be1eda7f")
+	)
 	(junction
 		(at 156.21 92.71)
 		(diameter 0)
@@ -1311,6 +1322,14 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1466786-cde6-4238-a148-eacb166af7c7")
+	)
+	(no_connect
+		(at 186.69 100.33)
+		(uuid "127af5e1-c5a2-483d-9a1c-b40f1a93df2c")
+	)
+	(no_connect
+		(at 186.69 92.71)
+		(uuid "36947a11-883f-4688-916d-0f86c2f7d9af")
 	)
 	(wire
 		(pts
