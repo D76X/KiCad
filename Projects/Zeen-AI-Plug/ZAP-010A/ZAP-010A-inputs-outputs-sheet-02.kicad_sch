@@ -2219,12 +2219,6 @@
 		(uuid "b1151028-e685-4aff-b0b8-517bbe0af934")
 	)
 	(junction
-		(at 74.93 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca26a524-95e9-4b98-885d-a37cb990c71b")
-	)
-	(junction
 		(at 67.31 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2699,16 +2693,6 @@
 			(type default)
 		)
 		(uuid "891efe79-e456-47ef-a3f1-220734e667e3")
-	)
-	(wire
-		(pts
-			(xy 74.93 27.94) (xy 74.93 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b4c1197-5668-4f1c-b588-6d565d19f825")
 	)
 	(wire
 		(pts
@@ -3306,13 +3290,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 151.13 38.608 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 154.94 38.608 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3469,13 +3448,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 149.86 112.268 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 153.67 112.268 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4037,13 +4011,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 149.86 124.968 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 153.67 124.968 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4602,13 +4571,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 140.97 43.18 0)
-=======
 		(property "Footprint" "Diode_SMD:D_3220_8050Metric"
 			(at 144.78 43.18 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4776,13 +4740,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 151.13 44.958 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 154.94 44.958 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5214,13 +5173,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 134.62 130.81 0)
-=======
 		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 138.43 130.81 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5299,13 +5253,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 134.62 92.71 0)
-=======
 		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 138.43 92.71 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5384,13 +5333,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 140.97 36.83 0)
-=======
 		(property "Footprint" "Diode_SMD:D_3220_8050Metric"
 			(at 144.78 36.83 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5480,13 +5424,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 134.62 105.41 0)
-=======
 		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 138.43 105.41 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5565,13 +5504,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 149.86 99.568 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 153.67 99.568 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5650,13 +5584,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 134.62 118.11 0)
-=======
 		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 138.43 118.11 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5737,13 +5666,8 @@
 				(justify left)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 134.62 163.83 0)
-=======
 		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
 			(at 138.43 163.83 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5818,13 +5742,8 @@
 				(justify left)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 134.62 179.07 0)
-=======
 		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
 			(at 138.43 179.07 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,13 +5816,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 149.86 137.668 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 153.67 137.668 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6140,13 +6054,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 74.93 27.94 0)
-=======
 		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
 			(at 138.43 171.45 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
