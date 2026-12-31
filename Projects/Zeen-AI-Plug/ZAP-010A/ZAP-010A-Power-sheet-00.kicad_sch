@@ -5106,13 +5106,8 @@
 				(justify left)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 67.818 128.27 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 101.092 128.27 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5194,13 +5189,8 @@
 				(justify left)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 71.628 152.4 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 97.282 152.4 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5841,13 +5831,8 @@
 				(justify left)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 107.95 124.46 0)
-=======
 		(property "Footprint" "Relay_THT:Relay_SPDT_Hongfa_HF3F-L-xx-1ZL1T"
 			(at 60.96 124.46 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6021,13 +6006,8 @@
 				(justify right)
 			)
 		)
-<<<<<<< HEAD
-		(property "Value" "LED RED"
-			(at 62.23 120.9674 90)
-=======
 		(property "Value" "RED"
 			(at 106.68 120.9674 90)
->>>>>>> c6c4e2b (20261227)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6037,13 +6017,8 @@
 				(justify right)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 66.04 118.11 0)
-=======
 		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 102.87 118.11 0)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6940,13 +6915,8 @@
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" ""
-			(at 63.5 147.828 90)
-=======
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 105.41 147.828 90)
->>>>>>> c6c4e2b (20261227)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
