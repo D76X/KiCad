@@ -3270,7 +3270,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "001c28bf-1f88-4d5e-bfe3-3b78b6e746a0")
-		(property "Reference" "R25"
+		(property "Reference" "R13"
 			(at 151.13 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3332,7 +3332,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R25")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -3350,7 +3350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01a10d57-0bb0-41e1-91ff-eac963923441")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR07"
 			(at 124.46 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -3410,7 +3410,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR025")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3428,7 +3428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0443ddc7-d8fd-4acf-b7b2-d35a700c05cb")
-		(property "Reference" "R27"
+		(property "Reference" "R10"
 			(at 149.86 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3490,7 +3490,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R27")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -3509,7 +3509,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bebb14a-0e9d-416a-a272-e9c22915da28")
-		(property "Reference" "R31"
+		(property "Reference" "R1"
 			(at 57.15 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3571,7 +3571,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R31")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -3588,7 +3588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0dde5200-13e5-48c6-8021-519c4621c808")
-		(property "Reference" "R201"
+		(property "Reference" "R7"
 			(at 73.66 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3650,7 +3650,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R201")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -3668,7 +3668,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15f5046e-3b2a-4db4-8af7-e2b63e2a05ce")
-		(property "Reference" "R202"
+		(property "Reference" "R8"
 			(at 73.66 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3730,7 +3730,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R202")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -3748,7 +3748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c382967-16b4-4d9f-80bd-723eb40ef147")
-		(property "Reference" "R204"
+		(property "Reference" "R5"
 			(at 71.12 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3812,7 +3812,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R204")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -3830,7 +3830,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "225e3e73-6cb9-40a1-a6f4-ce0eecf549a4")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR09"
 			(at 158.75 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3890,7 +3890,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR024")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -3909,7 +3909,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23403d72-47c4-46ea-bb79-c2ecbb193dbb")
-		(property "Reference" "R30"
+		(property "Reference" "R2"
 			(at 60.96 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3973,7 +3973,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R30")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -3991,7 +3991,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3064927e-7c31-4aac-93ef-2495b226c924")
-		(property "Reference" "R28"
+		(property "Reference" "R11"
 			(at 149.86 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4053,7 +4053,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R28")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -4071,7 +4071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31f6d569-1c3d-4910-af11-772fe2c74856")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR03"
 			(at 67.31 127 0)
 			(hide yes)
 			(show_name no)
@@ -4131,7 +4131,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR02")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -4149,7 +4149,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d93f7aa-817f-4071-aa59-48a0eef3eb9d")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR01"
 			(at 49.53 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4209,7 +4209,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR026")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -4228,7 +4228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44303df3-4e18-48f0-b808-22d45abf3b9c")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR06"
 			(at 74.93 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4288,7 +4288,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR027")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -4391,7 +4391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a584dd9-1298-4c3b-9727-d68ad1b149df")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR08"
 			(at 158.75 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4452,7 +4452,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR023")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -4470,7 +4470,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "583e6053-13ec-4ea7-8f29-afea478232c0")
-		(property "Reference" "R203"
+		(property "Reference" "R3"
 			(at 63.5 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4534,7 +4534,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R203")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -4551,7 +4551,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59d7ae80-f9c6-440d-96d6-29245dd3f43e")
-		(property "Reference" "D23"
+		(property "Reference" "D3"
 			(at 140.97 47.498 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4624,7 +4624,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "D23")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -4642,7 +4642,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fbe23fb-7ac0-4855-8fbf-fbf4b322f5c8")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR02"
 			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4703,7 +4703,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR01")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -4720,7 +4720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6017a97c-acb6-405a-9bf3-bafbdbd60965")
-		(property "Reference" "R24"
+		(property "Reference" "R14"
 			(at 149.5425 48.768 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4782,7 +4782,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R24")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -4800,7 +4800,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62a77f61-882d-413a-b4c9-e5970a21d735")
-		(property "Reference" "R206"
+		(property "Reference" "R4"
 			(at 63.5 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4862,7 +4862,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R206")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -4880,7 +4880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e36dcd8-55bd-4ee9-8534-33b3ea0da9ac")
-		(property "Reference" "D25"
+		(property "Reference" "D1"
 			(at 63.5 44.4499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4966,7 +4966,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "D25")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -4983,7 +4983,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bcbdea4-1646-4700-b090-309b2f4bb1ef")
-		(property "Reference" "Q22"
+		(property "Reference" "Q1"
 			(at 78.74 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5053,7 +5053,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "Q22")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -5153,7 +5153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a06315f0-479d-4129-860c-0d37b072c150")
-		(property "Reference" "SW24"
+		(property "Reference" "SW4"
 			(at 134.62 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5215,7 +5215,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "SW24")
+					(reference "SW4")
 					(unit 1)
 				)
 			)
@@ -5233,7 +5233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a07e3047-1b64-417d-b0ba-85ea48c66aaa")
-		(property "Reference" "SW21"
+		(property "Reference" "SW1"
 			(at 134.62 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5295,7 +5295,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "SW21")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -5313,7 +5313,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0302b82-8384-4034-8ef7-9d5597bf194c")
-		(property "Reference" "D24"
+		(property "Reference" "D2"
 			(at 142.5575 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5386,7 +5386,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "D24")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5404,7 +5404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6aa3216-77f8-4545-9a62-bd88dd0cc7d7")
-		(property "Reference" "SW22"
+		(property "Reference" "SW2"
 			(at 134.62 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5466,7 +5466,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "SW22")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -5484,7 +5484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c75d9f28-eb16-4e43-9c80-f0ccd9ffadf7")
-		(property "Reference" "R26"
+		(property "Reference" "R9"
 			(at 149.86 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5546,7 +5546,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R26")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -5564,7 +5564,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cef61326-d5b3-49bc-b93f-066202859d91")
-		(property "Reference" "SW23"
+		(property "Reference" "SW3"
 			(at 134.62 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5626,7 +5626,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "SW23")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -5796,7 +5796,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d522d84a-43a1-4f30-bf51-fdc3ab53c94d")
-		(property "Reference" "R29"
+		(property "Reference" "R12"
 			(at 149.86 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5858,7 +5858,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R29")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5876,7 +5876,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db5faf59-626f-4f63-9325-362f58ff2c61")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR04"
 			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5936,7 +5936,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR028")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -5953,7 +5953,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc958a86-6706-4426-b0c6-74ad0dc7a08f")
-		(property "Reference" "R205"
+		(property "Reference" "R6"
 			(at 71.12 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6015,7 +6015,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R205")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -6033,7 +6033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e69f440c-25c5-4884-b2fa-b5fd174bd583")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR05"
 			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6093,7 +6093,7 @@
 		(instances
 			(project "ZAP-010A-inputs-outputs-sheet-02"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR028")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
