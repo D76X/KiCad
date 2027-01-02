@@ -3336,16 +3336,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 41.91) (xy 63.5 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19484f5d-cdac-40aa-80f5-81bfc6fcf8ae")
-	)
-	(wire
-		(pts
 			(xy 40.64 78.74) (xy 50.8 78.74)
 		)
 		(stroke
@@ -3363,6 +3353,16 @@
 			(type default)
 		)
 		(uuid "1f8696a9-ca68-42c7-be6c-18be27466be9")
+	)
+	(wire
+		(pts
+			(xy 58.42 46.99) (xy 63.5 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fddb2ea-15d5-44c0-a85c-ab0f71a59c40")
 	)
 	(wire
 		(pts
@@ -3546,6 +3546,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 41.91) (xy 63.5 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53d763f7-0e92-4059-a36f-67ec7d8276eb")
+	)
+	(wire
+		(pts
 			(xy 59.69 73.66) (xy 63.5 73.66)
 		)
 		(stroke
@@ -3583,6 +3593,16 @@
 			(type default)
 		)
 		(uuid "5f8f38a9-7852-40cd-a83c-d9ed44fe07c0")
+	)
+	(wire
+		(pts
+			(xy 144.78 92.71) (xy 144.78 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "619e245b-9bcf-46c8-a133-595add03b341")
 	)
 	(wire
 		(pts
@@ -3956,13 +3976,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 46.99) (xy 63.5 46.99)
+			(xy 144.78 33.02) (xy 144.78 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb5a6816-b4da-40a0-acbd-6a0171a71dba")
+		(uuid "c801e196-b4a1-432d-a45d-4cd308e676df")
 	)
 	(wire
 		(pts
@@ -5338,6 +5358,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 144.78 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "573d9be5-df23-402d-b57f-cbe2f22644e1")
+		(property "Reference" "#PWR028"
+			(at 144.78 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 144.78 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 144.78 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ecb3bfe-b3ef-4c73-a15d-cb3f96714204")
+		)
+		(instances
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/231ee600-932d-40db-966b-94a9d2703b38"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 229.87 46.99 0)
 		(unit 1)
@@ -5420,6 +5518,84 @@
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c580107-5001-4e39-8a90-88dd9582b0f0")
+		(property "Reference" "#PWR029"
+			(at 144.78 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b1c2b7f-4c39-4ad9-bfdd-5a84d2406a9e")
+		)
+		(instances
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/231ee600-932d-40db-966b-94a9d2703b38"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
