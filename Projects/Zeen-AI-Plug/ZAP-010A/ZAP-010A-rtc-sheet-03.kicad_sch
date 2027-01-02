@@ -1324,12 +1324,16 @@
 		(uuid "c1466786-cde6-4238-a148-eacb166af7c7")
 	)
 	(no_connect
-		(at 186.69 100.33)
+		(at 140.97 95.25)
 		(uuid "127af5e1-c5a2-483d-9a1c-b40f1a93df2c")
 	)
 	(no_connect
-		(at 186.69 92.71)
+		(at 140.97 102.87)
 		(uuid "36947a11-883f-4688-916d-0f86c2f7d9af")
+	)
+	(no_connect
+		(at 115.57 105.41)
+		(uuid "f68b092e-0c27-418e-b41c-257130fe4074")
 	)
 	(wire
 		(pts
@@ -1759,7 +1763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2377fc38-36d9-404e-849b-d18ad9ebf532")
-		(property "Reference" "R30"
+		(property "Reference" "R2"
 			(at 115.57 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1781,7 +1785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0508_1220Metric"
 			(at 111.252 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -1823,7 +1827,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R30")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -1841,7 +1845,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39d80477-b27a-43f4-9780-14821171819f")
-		(property "Reference" "C31"
+		(property "Reference" "C1"
 			(at 199.39 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1863,7 +1867,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 196.5452 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1905,7 +1909,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "C31")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -1923,7 +1927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "411a44e9-1ccd-49e2-bfbc-f6f1e0414398")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR04"
 			(at 201.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1983,7 +1987,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR02")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -2022,8 +2026,9 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CH291-1220LF:BAT_CH291-1220LF"
+		(property "Footprint" "prj_battery_holders:BAT_CH291-1220LF"
 			(at 173.736 104.902 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2168,7 +2173,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ec09150-118c-4d45-b68d-871f1d23cde4")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR05"
 			(at 201.93 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2228,7 +2233,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR027")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -2246,7 +2251,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b5db134-e74d-4546-9b47-57366adfffaa")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR02"
 			(at 125.73 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2306,7 +2311,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR03")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -2324,7 +2329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61fa2480-7003-4fd8-81ca-bf9649f59b05")
-		(property "Reference" "R31"
+		(property "Reference" "R1"
 			(at 107.95 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2346,7 +2351,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0508_1220Metric"
 			(at 112.268 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -2388,7 +2393,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "R31")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -2406,7 +2411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e1ae116-5c74-4bf2-82c3-488ec71f3200")
-		(property "Reference" "C32"
+		(property "Reference" "C2"
 			(at 212.09 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2428,7 +2433,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 209.2452 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2470,7 +2475,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "C32")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -2488,7 +2493,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74f6f63e-6c37-4666-8c4e-ba2d665c9bba")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR03"
 			(at 128.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -2548,7 +2553,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "#PWR026")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -2566,7 +2571,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd89a716-e677-4dcf-808f-5b193ca8918b")
-		(property "Reference" "U21"
+		(property "Reference" "U1"
 			(at 130.4133 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2672,7 +2677,7 @@
 		(instances
 			(project "ZAP-010A-rtc-sheet-03"
 				(path "/94dee854-0a53-4e1f-93e1-224f71ccb1f3"
-					(reference "U21")
+					(reference "U1")
 					(unit 1)
 				)
 			)

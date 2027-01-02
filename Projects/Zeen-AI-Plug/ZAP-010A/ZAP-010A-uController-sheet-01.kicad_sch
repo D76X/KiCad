@@ -4654,7 +4654,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11673796-652d-48c4-b4c6-68bf9c6f0dfa")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR04"
 			(at 69.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4714,7 +4714,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "#PWR013")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -4732,7 +4732,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16fcea78-bc79-4368-a73a-0a665430c3c8")
-		(property "Reference" "R13"
+		(property "Reference" "R3"
 			(at 83.82 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4752,7 +4752,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 83.82 137.922 90)
 			(hide yes)
 			(show_name no)
@@ -4794,7 +4794,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "R13")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -4812,7 +4812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "189acefd-265f-4bfe-b669-d0de3a1c5fdf")
-		(property "Reference" "C12"
+		(property "Reference" "C1"
 			(at 54.61 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4832,7 +4832,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 58.42 47.9552 0)
 			(hide yes)
 			(show_name no)
@@ -4874,7 +4874,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C12")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -4891,7 +4891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "254cad68-dde4-4b60-907d-ff8c4a0e060e")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR06"
 			(at 124.46 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -4951,7 +4951,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "#PWR016")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -4969,7 +4969,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b02ac61-e4a9-46dd-838d-4265e5ec3a4d")
-		(property "Reference" "C13"
+		(property "Reference" "C2"
 			(at 54.61 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4989,7 +4989,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 58.42 79.7052 0)
 			(hide yes)
 			(show_name no)
@@ -5031,7 +5031,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C13")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -5049,7 +5049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e41c0b9-fdc5-475f-9ad7-04c39d9514f1")
-		(property "Reference" "U12"
+		(property "Reference" "U1"
 			(at 126.1111 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5128,7 +5128,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "U12")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -5146,7 +5146,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c343ef5-b973-46cb-8aaf-c47802eacb12")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR02"
 			(at 59.69 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -5206,7 +5206,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "#PWR014")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -5223,7 +5223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ff26b40-7d67-4147-9e0d-afe0ee43ea87")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR05"
 			(at 96.52 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5283,7 +5283,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "#PWR015")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -5301,7 +5301,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68a93b25-231e-4a34-89d9-7d68dddcb07b")
-		(property "Reference" "C16"
+		(property "Reference" "C7"
 			(at 233.68 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5323,7 +5323,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 230.8352 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5365,7 +5365,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C16")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -5382,7 +5382,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d58aa2a-0225-4afd-8e6c-abb5e3b9d05e")
-		(property "Reference" "R12"
+		(property "Reference" "R2"
 			(at 83.82 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5402,7 +5402,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 83.82 138.938 90)
 			(hide yes)
 			(show_name no)
@@ -5444,7 +5444,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "R12")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -5462,7 +5462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9593ee87-f558-42c6-856a-a35c7d40dfd2")
-		(property "Reference" "R15"
+		(property "Reference" "R5"
 			(at 135.89 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5482,7 +5482,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 135.89 148.082 90)
 			(hide yes)
 			(show_name no)
@@ -5524,7 +5524,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "R15")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5542,7 +5542,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a373ad3a-80ff-426a-ace1-fbd6209a0372")
-		(property "Reference" "U11"
+		(property "Reference" "U2"
 			(at 146.9233 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5723,7 +5723,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "U11")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -5741,7 +5741,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4fdb374-2863-4212-8f3e-f7583c7f6d0f")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR03"
 			(at 69.85 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5801,7 +5801,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "#PWR012")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -5818,7 +5818,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a624d717-d9c9-4cfd-875e-aa5ba0310945")
-		(property "Reference" "J11"
+		(property "Reference" "J1"
 			(at 59.436 122.174 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5925,7 +5925,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "J11")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -5943,7 +5943,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a76d97c5-a034-4c41-9b58-ca857488075c")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR01"
 			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6003,7 +6003,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "#PWR011")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -6021,7 +6021,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba740dc5-5bc7-433a-a4e8-7da91f10a9ce")
-		(property "Reference" "C18"
+		(property "Reference" "C4"
 			(at 97.79 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6041,7 +6041,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 92.4052 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6083,7 +6083,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C18")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6100,7 +6100,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bed62cb0-e5b9-45d6-8f5a-4dd49445660f")
-		(property "Reference" "TP11"
+		(property "Reference" "TP2"
 			(at 180.34 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6161,7 +6161,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "TP11")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -6179,7 +6179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c21a0987-1a5b-4913-8863-a6d56f93bb09")
-		(property "Reference" "C14"
+		(property "Reference" "C6"
 			(at 214.63 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6201,7 +6201,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 211.7852 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6243,7 +6243,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C14")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6260,7 +6260,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c445fd3c-a841-4154-818f-d910b88385c0")
-		(property "Reference" "TP10"
+		(property "Reference" "TP1"
 			(at 169.672 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6321,7 +6321,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "TP10")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -6338,7 +6338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c63ededd-731b-4084-a66b-540e3d490893")
-		(property "Reference" "R14"
+		(property "Reference" "R4"
 			(at 135.89 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6358,7 +6358,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 135.89 149.098 90)
 			(hide yes)
 			(show_name no)
@@ -6400,7 +6400,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "R14")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -6418,7 +6418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc7c86bf-1a7c-429b-9328-b0c17d310456")
-		(property "Reference" "C15"
+		(property "Reference" "C3"
 			(at 76.2 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6438,7 +6438,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 70.8152 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6480,7 +6480,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C15")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -6498,7 +6498,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cdf1473b-6e52-481e-816d-8a82cb2fb73c")
-		(property "Reference" "R11"
+		(property "Reference" "R1"
 			(at 72.39 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6520,7 +6520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 68.072 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -6562,7 +6562,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "R11")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6580,7 +6580,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d43c8264-9353-405d-b174-63570f07d31a")
-		(property "Reference" "C11"
+		(property "Reference" "C5"
 			(at 201.93 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6602,7 +6602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 199.0852 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6644,7 +6644,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C11")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -6662,7 +6662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9c97bd5-d3d9-40d8-8059-d9ea927b497f")
-		(property "Reference" "SW11"
+		(property "Reference" "SW1"
 			(at 54.61 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6724,7 +6724,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "SW11")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -6742,7 +6742,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2717157-7842-476a-b8e2-e8467286db78")
-		(property "Reference" "SW12"
+		(property "Reference" "SW2"
 			(at 54.61 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6804,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "SW12")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -6822,7 +6822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e32a0c76-12ae-47a5-b9d1-2cd0924b2cd5")
-		(property "Reference" "C17"
+		(property "Reference" "C8"
 			(at 246.38 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6844,7 +6844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 243.5352 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6886,7 +6886,7 @@
 		(instances
 			(project "ZAP-010A-uController-sheet-01"
 				(path "/5e1e47c2-6b11-447d-ac05-78bb88e9450a"
-					(reference "C17")
+					(reference "C8")
 					(unit 1)
 				)
 			)

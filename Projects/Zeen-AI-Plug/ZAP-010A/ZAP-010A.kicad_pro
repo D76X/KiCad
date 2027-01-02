@@ -662,7 +662,7 @@
       {
         "filename": "ZAP-010A.kicad_sch",
         "name": "",
-        "uuid": "94dee854-0a53-4e1f-93e1-224f71ccb1f3"
+        "uuid": "537a88bd-7a46-41c4-810e-f759d6a9c173"
       }
     ],
     "used_designators": "#PWR1-5,C1-6,D1-2,F1,J1,R1-2,RV1,U1-2",
@@ -670,7 +670,7 @@
   },
   "sheets": [
     [
-      "94dee854-0a53-4e1f-93e1-224f71ccb1f3",
+      "537a88bd-7a46-41c4-810e-f759d6a9c173",
       ""
     ]
   ],
