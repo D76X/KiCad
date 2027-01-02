@@ -5,6 +5,190 @@
 	(uuid "537a88bd-7a46-41c4-810e-f759d6a9c173")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 46.355 100.965)
+		(size 52.705 26.035)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "231ee600-932d-40db-966b-94a9d2703b38")
+		(property "Sheetname" "uController-01"
+			(at 46.355 100.2534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZAP-010A-uController-sheet-01.kicad_sch"
+			(at 46.355 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 44.45 41.275)
+		(size 54.61 34.925)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "37457d3c-c23e-4e0f-a5b5-5d28efedc23d")
+		(property "Sheetname" "Power-00"
+			(at 44.45 40.5634 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZAP-010A-Power-sheet-00.kicad_sch"
+			(at 44.45 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 117.475 41.91)
+		(size 52.705 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "86bc9ced-3206-44ac-848e-6f548fd199d6")
+		(property "Sheetname" "Inputs-and-Outputs-02"
+			(at 117.475 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZAP-010A-inputs-outputs-sheet-02.kicad_sch"
+			(at 117.475 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125.095 102.235)
+		(size 47.625 22.225)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a3eebf33-0f78-4a52-95dc-431a950d72b6")
+		(property "Sheetname" "RCT-RealTimeClock-03"
+			(at 125.095 101.5234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZAP-010A-rtc-sheet-03.kicad_sch"
+			(at 125.095 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173"
+					(page "5")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

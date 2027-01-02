@@ -4822,6 +4822,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "U2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4896,6 +4902,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "TP1")
 					(unit 1)
 				)
@@ -4978,6 +4990,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "C5")
 					(unit 1)
 				)
@@ -5069,6 +5087,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5148,6 +5172,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "R3")
 					(unit 1)
 				)
@@ -5235,6 +5265,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "R4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5309,6 +5345,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -5399,6 +5441,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "J1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5475,6 +5523,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "D4")
 					(unit 1)
 				)
@@ -5561,6 +5615,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "R1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5635,6 +5695,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -5718,6 +5784,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5792,6 +5864,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -5887,6 +5965,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "K1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5976,6 +6060,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "D3")
 					(unit 1)
 				)
@@ -6074,6 +6164,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "D1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6156,6 +6252,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "C2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6232,6 +6334,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "F1")
 					(unit 1)
 				)
@@ -6341,6 +6449,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "D2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6415,6 +6529,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "#PWR03")
 					(unit 1)
 				)
@@ -6497,6 +6617,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "R5")
 					(unit 1)
 				)
@@ -6637,6 +6763,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6715,6 +6847,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "C3")
 					(unit 1)
 				)
@@ -6801,6 +6939,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "C6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6876,6 +7020,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "#PWR01")
 					(unit 1)
 				)
@@ -6961,6 +7111,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "R2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7039,6 +7195,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "C4")
 					(unit 1)
 				)
@@ -7129,6 +7291,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7203,6 +7371,12 @@
 		(instances
 			(project "ZAP-010A-Power-sheet-00"
 				(path "/4bdd5c0c-c6b4-4919-a2a9-8a905337cf27"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
 					(reference "TP2")
 					(unit 1)
 				)
@@ -7289,6 +7463,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "C1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7367,12 +7547,12 @@
 					(unit 1)
 				)
 			)
+			(project "ZAP-010A"
+				(path "/537a88bd-7a46-41c4-810e-f759d6a9c173/37457d3c-c23e-4e0f-a5b5-5d28efedc23d"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

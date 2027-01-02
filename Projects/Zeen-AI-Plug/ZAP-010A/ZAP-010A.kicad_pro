@@ -665,13 +665,29 @@
         "uuid": "537a88bd-7a46-41c4-810e-f759d6a9c173"
       }
     ],
-    "used_designators": "#PWR1-5,C1-6,D1-2,F1,J1,R1-2,RV1,U1-2",
+    "used_designators": "#PWR1-27,BT1,C1-16,D1-7,F1,FID1-3,J1-3,K1,LS1,Q1-2,R1-26,RV1,SW1-6,TP1-4,U1-5",
     "variants": []
   },
   "sheets": [
     [
       "537a88bd-7a46-41c4-810e-f759d6a9c173",
       ""
+    ],
+    [
+      "37457d3c-c23e-4e0f-a5b5-5d28efedc23d",
+      "Power-00"
+    ],
+    [
+      "231ee600-932d-40db-966b-94a9d2703b38",
+      "uController-01"
+    ],
+    [
+      "86bc9ced-3206-44ac-848e-6f548fd199d6",
+      "Inputs-and-Outputs-02"
+    ],
+    [
+      "a3eebf33-0f78-4a52-95dc-431a950d72b6",
+      "RCT-RealTimeClock-03"
     ]
   ],
   "text_variables": {},
